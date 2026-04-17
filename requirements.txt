@@ -1,0 +1,14 @@
+chainlit
+langchain
+langchain-openai
+langchain-community
+chromadb
+sentence-transformers
+pypdf
+tiktoken
+python-dotenv
+transformers
+torch
+pillow
+duckduckgo-search
+numexpr
